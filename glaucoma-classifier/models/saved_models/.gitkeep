@@ -1,0 +1,5 @@
+# Placeholder for trained model weights
+# After training, model files will be saved here:
+# - custom_cnn.h5
+# - resnet50.h5
+# - efficientnet.h5

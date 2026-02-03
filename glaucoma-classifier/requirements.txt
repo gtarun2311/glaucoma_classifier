@@ -1,0 +1,38 @@
+# Deep Learning & ML
+tensorflow==2.15.0
+keras==2.15.0
+scikit-learn==1.4.0
+numpy==1.26.3
+pandas==2.1.4
+
+# Image Processing
+opencv-python==4.9.0.80
+Pillow==10.2.0
+
+# Explainability
+tf-keras-vis==0.8.7
+
+# API Backend
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+
+# Frontend
+streamlit==1.30.0
+
+# PDF Generation
+reportlab==4.0.8
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# Testing
+pytest==7.4.4
+httpx==0.26.0
+
+# Type hints
+typing-extensions==4.9.0

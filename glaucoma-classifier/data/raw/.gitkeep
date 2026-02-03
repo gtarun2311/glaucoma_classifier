@@ -1,0 +1,10 @@
+# Placeholder for raw dataset
+# Download ACRIMA dataset and place fundus images here
+# Expected structure:
+# raw/
+#   Normal/
+#     image1.jpg
+#     image2.jpg
+#   Glaucoma/
+#     image1.jpg
+#     image2.jpg
